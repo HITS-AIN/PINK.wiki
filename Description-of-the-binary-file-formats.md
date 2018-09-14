@@ -1,4 +1,4 @@
-  Arrays are in FORTRAN notation: First index is the slowest, last index is the fastest.
+Arrays are in FORTRAN notation: First index is the slowest, last index is the fastest.
 
   1. Image file
 
@@ -25,3 +25,11 @@
     (1)(integer) SOM_height
     (1)(integer) SOM_depth
     (number_of_images, SOM_width, SOM_height, SOM_depth)(float) euclidian_distance
+
+  4. Best rotation and flipping parameter file
+
+    (1)(integer) number_of_images
+    (1)(integer) SOM_width
+    (1)(integer) SOM_height
+    (1)(integer) SOM_depth
+    (number_of_images, SOM_width, SOM_height, SOM_depth)(bool) flipped, angle_in_radian
